@@ -7,9 +7,9 @@
 
 <p align="left"> <a href="https://twitter.com/joy_ngaru" target="blank"><img src="https://img.shields.io/twitter/follow/@joy_ngaru?logo=twitter&style=for-the-badge" alt="joy_ngaru" /></a> </p>
 
-- 🔭 I’m currently working on [BizListing-Ke](https://github.com/JoyNgaru/BizListing-Ke)
+- 🔭 I’m currently working on creating a framework for responsible AIoT
 
-- 🌱 I’m currently learning **DevOps and AWS**
+- 🌱 I’m currently learning **AIoT and AWS**
 
 - 👨‍💻 All of my projects are available at [https://github.com/JoyNgaru](https://github.com/JoyNgaru)
 
