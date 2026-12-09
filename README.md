@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Joy Wanjiku Ng'aru</h1>
-<h3 align="center">Your personal Software and DevOps Engineer</h3>
+<h3 align="center">Your personal Solutions Architect</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=joyngaru&label=Profile%20views&color=0e75b6&style=flat" alt="joyngaru" /> </p>
 
